@@ -2,7 +2,7 @@
 name: hermes-ppt-workflow
 description: 六步 PPT 生成工作流（受 Codex PPT Skill ⭐2,542 启发）：大纲→风格→样张→子agent并行生成→组装PPTX→演讲稿备注。零外部API依赖，基于PptxGenJS直接生成可编辑PPTX，支持10种内置风格+自定风格，中文原生支持。
 category: creative
-version: 1.1.0
+version: 1.2.0
 tags: [ppt, presentation, pptx, slides, deck, workflow, chinese]
 triggers:
   - "做PPT"
@@ -214,9 +214,12 @@ module.exports = { createSlide, slideConfig };
 - [ ] `python -m markitdown output/presentation.pptx` 可正常提取文字
 - [ ] 演讲稿备注已写入每页
 
-## 风格参考文件
+## 参考文件
 
-每份风格参考文件存放在 `references/` 下，包含：色板、推荐字体、布局特征、案例图。
+| 文件 | 内容 |
+|------|------|
+| `references/slide-types.md` | 5 种页面类型详解（Cover/TOC/Section-Divider/Content/Summary），含布局方案、字号层级、设计原则 |
+| `references/清爽专业风.md` 等 10 个文件 | 每种风格的配色/字体/布局特征 |
 
 ## 参考
 
